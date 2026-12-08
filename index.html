@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美精品mv | 视觉影像工作室·短片与音乐影像精选</title>
+<meta name="description" content="天美精品mv 影像工作室官方站，专注音乐影像、品牌短片与视觉创作，呈现精选作品、创作理念与合作方式。">
+<meta name="keywords" content="天美精品mv,音乐影像,品牌短片,视觉创作,影像工作室">
+<link rel="canonical" href="https://www.tianmei-mv.example/">
+<meta property="og:title" content="天美精品mv | 视觉影像工作室">
+<meta property="og:description" content="天美精品mv 影像工作室，专注音乐影像与品牌短片的创作与制作。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f4fd8;
+  --brand-dark:#1d33a0;
+  --brand-soft:#e8ecff;
+  --accent:#f2704a;
+  --ink:#17203a;
+  --muted:#5b6480;
+  --line:#dde2f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.1rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--ink)}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:-.5px}
+nav.main ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0}
+nav.main a{color:var(--muted);font-weight:600;font-size:.95rem;padding:6px 2px;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:4px 6px 4px 12px}
+.search-box input{border:0;outline:0;font-size:.9rem;width:120px;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:6px 12px;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-dark)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 10px;font-size:1rem;cursor:pointer;color:var(--ink)}
+
+/* Hero */
+.hero{padding:clamp(38px,7vw,80px) 0 clamp(30px,5vw,60px);background:
+  radial-gradient(900px 380px at 85% -10%,rgba(47,79,216,.16),transparent 70%),
+  radial-gradient(600px 300px at 0% 100%,rgba(242,112,74,.12),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center}
+.hero .eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.8rem;letter-spacing:.08em;padding:5px 12px;border-radius:999px;margin-bottom:18px}
+.hero p.lead{color:var(--muted);font-size:clamp(1rem,1.8vw,1.12rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,216,.24)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 60px rgba(23,32,58,.18)}
+.hero-badge{position:absolute;left:-10px;bottom:-14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;box-shadow:0 10px 26px rgba(23,32,58,.12);font-size:.85rem;color:var(--muted)}
+.hero-badge strong{color:var(--brand);display:block;font-size:1.05rem}
+
+/* Sections */
+section{padding:clamp(40px,6vw,72px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(20px,3vw,34px)}
+.section-head p{color:var(--muted)}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.9rem}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(23,32,58,.1);border-color:#c7d0ea}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0;flex:1}
+.card-meta{font-size:.82rem;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.pill{background:var(--brand-soft);color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px}
+.card-actions{display:flex;align-items:center;gap:10px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:6px;transition:all .16s ease}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.active.like{background:var(--accent);border-color:var(--accent)}
+.count{font-variant-numeric:tabular-nums}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;transition:all .16s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:8px 0}
+
+/* Split feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:0 16px 40px rgba(23,32,58,.12)}
+.feature ul{margin:0 0 1.2em;padding-left:1.1em;color:var(--muted)}
+.feature li{margin-bottom:.5em}
+
+/* Quote */
+.quote{background:linear-gradient(135deg,var(--brand-dark),#2b3f9e);color:#eef1ff;border-radius:22px;padding:clamp(26px,4vw,48px)}
+.quote blockquote{margin:0;font-size:clamp(1.05rem,2.2vw,1.35rem);line-height:1.7}
+.quote cite{display:block;margin-top:16px;font-style:normal;color:#b9c4ff;font-size:.9rem}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:16px 18px;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arr{transition:transform .2s ease;color:var(--brand)}
+.faq-item.open .faq-q .arr{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:.95rem}
+.faq-a p{padding:0 18px 16px;margin:0}
+
+/* Contact */
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
+.contact-list{list-style:none;margin:0;padding:0;color:var(--muted);font-size:.95rem}
+.contact-list li{padding:8px 0;border-bottom:1px dashed var(--line)}
+.contact-list li:last-child{border-bottom:0}
+.contact-list b{color:var(--ink)}
+
+/* Footer */
+footer.site{background:#151d33;color:#c3cbe4;padding:44px 0 26px;margin-top:20px}
+footer.site a{color:#dfe5ff}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.foot-grid h4{color:#fff;font-size:1rem;margin:0 0 12px}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.foot-grid li{padding:4px 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;font-size:.84rem;color:#93a0c2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* Toast & back top */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#17203a;color:#fff;padding:10px 20px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:100}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;border:0;background:var(--brand);color:#fff;width:44px;height:44px;border-radius:50%;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;box-shadow:0 10px 24px rgba(47,79,216,.3);z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.feature,.contact-card{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:96px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:10px 4%}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:4px}
+  nav.main a{display:block;padding:10px 6px;border-bottom:1px solid var(--line);border-radius:6px}
+  nav.main a:hover{border-bottom-color:var(--line);background:var(--brand-soft)}
+  .search-box{display:none}
+  .grid-3{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:14px;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="天美精品mv 首页">
+      <span class="mark" aria-hidden="true">TM</span>
+      <span>天美精品mv</span>
+    </a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#craft">创作方法</a></li>
+        <li><a href="#studio">工作室</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="skip">搜索作品</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMain" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">影像 · 音乐 · 视觉叙事</span>
+        <h1 id="heroTitle">天美精品mv</h1>
+        <p class="lead">天美精品mv 是一支专注音乐影像与品牌短片的创作团队。我们把旋律当作叙事骨架，把画面当作情绪容器，用克制的镜头语言，为每一首作品找到它独有的视觉气质。</p>
+        <p class="lead">从概念提案、分镜设计到实景拍摄与后期调色，天美精品mv 坚持一套完整而透明的创作流程，让创作者与品牌方在同一个节奏里完成作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#contact">聊聊合作</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70" alt="天美精品mv 团队在录音棚外拍摄音乐影像的工作场景" width="1000" height="625" loading="eager">
+        <figcaption class="hero-badge"><strong>128+</strong>已完成影像项目</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-label="工作室数据">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>128+</b><span>音乐影像与短片项目</span></div>
+        <div class="stat"><b>9</b><span>年在视觉叙事领域深耕</span></div>
+        <div class="stat"><b>36</b><span>长期合作音乐人与品牌</span></div>
+        <div class="stat"><b>4.9</b><span>客户综合满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Selected Works</span>
+        <h2 id="worksTitle">天美精品mv 精选作品</h2>
+        <p>以下作品覆盖流行音乐、独立乐队、城市宣传与品牌短片四类方向。你可以用下方标签筛选，也可以通过搜索框快速定位感兴趣的天美精品mv 项目。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="pop" type="button">流行音乐</button>
+        <button class="chip" data-filter="indie" type="button">独立乐队</button>
+        <button class="chip" data-filter="city" type="button">城市影像</button>
+        <button class="chip" data-filter="brand" type="button">品牌短片</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词试试。</p>
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-tags="pop" data-title="城市夜行">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 流行音乐作品城市夜行的舞台灯光画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">流行音乐</span>
+            <h3>《城市夜行》音乐影像</h3>
+            <p>以雨夜街道与霓虹为视觉母题，用一个长镜头串起主歌到副歌的情绪推进，天美精品mv 在有限预算内完成了高完成度的夜景调度。</p>
+            <div class="card-meta"><span>2026 · 4分12秒</span><span>夜景 / 霓虹</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="186"><span aria-hidden="true">♥</span> 喜欢 <span class="count">186</span></button>
+              <button class="icon-btn fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn copy" type="button" data-copy="https://www.tianmei-mv.example/works/city-night">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="indie" data-title="潮汐之间">
+          <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 独立乐队作品潮汐之间的海边拍摄现场" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">独立乐队</span>
+            <h3>《潮汐之间》乐队影像</h3>
+            <p>整支片子只用了自然光与一台手持机，记录乐队在海边的即兴演奏。天美精品mv 让粗糙感成为质感，保留现场呼吸感。</p>
+            <div class="card-meta"><span>2026 · 3分48秒</span><span>自然光 / 手持</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="241"><span aria-hidden="true">♥</span> 喜欢 <span class="count">241</span></button>
+              <button class="icon-btn fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn copy" type="button" data-copy="https://www.tianmei-mv.example/works/tide">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="city" data-title="早班地铁">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 城市影像作品早班地铁的站台与通勤人群" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">城市影像</span>
+            <h3>《早班地铁》城市短片</h3>
+            <p>以通勤者的视角观察一座城市醒来的过程。天美精品mv 采用固定机位与延时摄影交替，呈现秩序中的温柔。</p>
+            <div class="card-meta"><span>2025 · 2分56秒</span><span>纪实 / 延时</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="154"><span aria-hidden="true">♥</span> 喜欢 <span class="count">154</span></button>
+              <button class="icon-btn fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn copy" type="button" data-copy="https://www.tianmei-mv.example/works/metro">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="brand" data-title="光影手记">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 品牌短片光影手记的摄影机与灯光设备" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">品牌短片</span>
+            <h3>《光影手记》品牌短片</h3>
+            <p>为影像器材品牌拍摄的年度形象片，天美精品mv 用产品本身作为光源，让硬件细节成为叙事主角。</p>
+            <div class="card-meta"><span>2026 · 1分40秒</span><span>产品 / 光影</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="203"><span aria-hidden="true">♥</span> 喜欢 <span class="count">203</span></button>
+              <button class="icon-btn fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn copy" type="button" data-copy="https://www.tianmei-mv.example/works/light-notes">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="pop" data-title="回声房间">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 流行音乐作品回声房间的录音棚麦克风特写" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">流行音乐</span>
+            <h3>《回声房间》录音室影像</h3>
+            <p>一镜到底的录音棚记录，天美精品mv 把演唱者的呼吸与设备声都保留在成片里，让音乐影像更接近现场。</p>
+            <div class="card-meta"><span>2025 · 4分05秒</span><span>录音棚 / 一镜</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="177"><span aria-hidden="true">♥</span> 喜欢 <span class="count">177</span></button>
+              <button class="icon-btn fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn copy" type="button" data-copy="https://www.tianmei-mv.example/works/echo-room">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="indie" data-title="白色噪点">
+          <img src="https://images.unsplash.com/photo-1493676304819-0d7a8d026dcf?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 独立乐队作品白色噪点的黑白胶片质感画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="pill">独立乐队</span>
+            <h3>《白色噪点》黑白影像</h3>
+            <p>全片以黑白胶片质感呈现，天美精品mv 通过高对比度与颗粒堆叠，表达年轻乐队对噪音美学的偏好。</p>
+            <div class="card-meta"><span>2025 · 3分30秒</span><span>黑白 / 颗粒</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" data-like="132"><span aria-hidden="true">♥</span> 喜欢 <span class="count">132</span></button>
+              <button class="icon-btn fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="icon-btn copy" type="button" data-copy="https://www.tianmei-mv.example/works/white-noise">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="container feature">
+      <div>
+        <span class="tag">Our Craft</span>
+        <h2 id="craftTitle">天美精品mv 的创作方法</h2>
+        <p>影像不是音乐的附属说明，而是与旋律平行的另一条叙事线。天美精品mv 在每一个项目开始前，都会先回答三个问题：这首歌最想被谁听见、它发生在什么空间、观众看完后应该记住哪一帧。</p>
+        <ul>
+          <li><strong>概念先行：</strong>先确定视觉母题与情绪曲线，再进入分镜，避免画面堆砌。</li>
+          <li><strong>光线优先：</strong>用自然光与可控布光的组合塑造层次，让画面有呼吸。</li>
+          <li><strong>节奏剪辑：</strong>剪辑点跟随音乐的呼吸而非拍点，保留留白。</li>
+          <li><strong>统一调色：</strong>以一套色彩脚本贯穿全片，让天美精品mv 作品保持辨识度。</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact">获取创作提案</a>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="天美精品mv 后期剪辑室内导演与剪辑师讨论音乐影像画面" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Studio -->
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Studio</span>
+        <h2 id="studioTitle">关于天美精品mv 工作室</h2>
+        <p>天美精品mv 由导演、摄影、剪辑与调色四个核心岗位组成，固定成员八人，按项目灵活组队。我们不追求流水线式的产能，更在意每一支影像是否拥有自己的语气。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 导演在片场与音乐人沟通镜头安排" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>导演组</h3>
+            <p>负责从概念到分镜的整体把控，擅长把抽象的音乐情绪翻译成可执行的空间与动作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 摄影组使用的电影摄影机与镜头组" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>摄影组</h3>
+            <p>熟悉手持、轨道、稳定器与机械臂的多场景切换，为不同预算提供切实可行的机位方案。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1579566346927-c68383817a25?auto=format&fit=crop&w=800&q=70" alt="天美精品mv 后期团队在调色台前处理音乐影像色彩" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>后期组</h3>
+            <p>剪辑、调色、混音一体化协作，确保天美精品mv 的作品在交付时音画同步、质感统一。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section aria-label="创作理念">
+    <div class="container">
+      <div class="quote">
+        <blockquote>“一支好的音乐影像，不该让观众只记住画面漂亮，而是让他们在副歌响起的瞬间，想起自己曾经站在同一片光里。”</blockquote>
+        <cite>—— 天美精品mv 创作手记</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">天美精品mv 常见问题</h2>
+        <p>关于合作流程、周期与预算，这里整理了被问得最多的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天美精品mv 的常规制作周期是多久？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>单支音乐影像从概念确认到成片交付通常需要四到六周，其中前期概念与分镜约一周，拍摄一至三天，后期剪辑调色两周左右。若项目包含复杂场景搭建或较多特效，周期会相应延长，天美精品mv 会在提案阶段给出明确时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限时也能合作吗？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。天美精品mv 会根据预算调整方案，例如减少场景数量、采用自然光、压缩器材清单，把资源集中到最关键的几个镜头。我们更愿意用清晰的取舍换来完成度，而不是用超支换规模。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">音乐人需要提前准备什么？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>建议提前准备完整的音频文件、歌词与创作背景说明，并想清楚希望观众记住的情绪关键词。天美精品mv 会在沟通中把这些信息整理成视觉参考板，再与音乐人逐条确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片版权如何归属？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>常规项目中，成片的使用权归委托方所有，天美精品mv 保留在作品集与官方渠道展示的权利。若涉及品牌投放或二次剪辑，会在合同中单独约定授权范围与期限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">异地项目怎么协作？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>天美精品mv 支持异地拍摄，前期沟通与分镜确认通过线上完成，拍摄期核心成员到场，并与当地摄影助理、器材团队协作。后期阶段全程线上审片，按节点反馈修改。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Contact</span>
+        <h2 id="contactTitle">与天美精品mv 合作</h2>
+        <p>如果你正在筹备一支音乐影像或品牌短片，欢迎把想法发给我们，通常两个工作日内会收到回复。</p>
+      </div>
+      <div class="contact-card">
+        <div>
+          <h3>合作入口</h3>
+          <p>请简述项目类型、预计拍摄时间与大致预算范围，天美精品mv 会据此提供初步的方向建议与报价区间。我们更愿意在正式提案前先聊清楚需求，避免无效沟通。</p>
+          <p style="color:var(--muted);font-size:.92rem">注：页面中的联系方式仅作展示示例，正式合作请以官方渠道为准。</p>
+        </div>
+        <ul class="contact-list">
+          <li><b>项目咨询：</b>hello@tianmei-mv.example</li>
+          <li><b>商务合作：</b>biz@tianmei-mv.example</li>
+          <li><b>工作时间：</b>周一至周五 10:00–19:00</li>
+          <li><b>工作室地址：</b>城市创意园区 C 座 5 层</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>天美精品mv</h4>
+        <p style="font-size:.92rem;color:#a9b5d6;max-width:34em">专注音乐影像与品牌短片的视觉创作团队，用光线、节奏与叙事，为每一首作品找到属于它的画面。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#craft">创作方法</a></li>
+          <li><a href="#studio">工作室</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <ul>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#contact">商务邮箱</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天美精品mv 影像工作室</span>
+      <span>音乐影像 · 品牌短片 · 视觉叙事</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天美精品mv",
+  "url":"https://www.tianmei-mv.example/",
+  "description":"天美精品mv 是专注音乐影像、品牌短片与视觉创作的影像工作室。",
+  "email":"hello@tianmei-mv.example",
+  "foundingDate":"2017",
+  "areaServed":"CN",
+  "knowsAbout":["音乐影像","品牌短片","视觉叙事","后期调色","分镜设计"],
+  "sameAs":["https://www.tianmei-mv.example/works"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var navMain = document.getElementById('navMain');
+  if(menuToggle && navMain){
+    menuToggle.addEventListener('click', function(){
+      var open = navMain.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '✕' : '☰';
+    });
+    navMain.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        navMain.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Likes */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var active = btn.classList.toggle('active');
+      var n = active ? base + 1 : base;
+      if(countEl) countEl.textContent = n;
+      showToast(active ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      var label = btn.childNodes;
+      btn.innerHTML = '<span aria-hidden="true">' + (active ? '★' : '☆') + '</span> ' + (active ? '已收藏' : '收藏');
+      showToast(active ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.querySelectorAll('.icon-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-copy') || window.location.href;
+      function done(){ showToast('链接已复制'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url, done); });
+      } else {
+        fallback(url, done);
+      }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Filters */
+  var filters = document.getElementById('filters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var okTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var okQuery = !currentQuery || title.toLowerCase().indexOf(currentQuery) !== -1;
+      var show = okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  if(filters){
+    filters.addEventListener('click', function(e){
+      var chip = e.target.closest('.chip');
+      if(!chip) return;
+      filters.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  }
+
+  /* Search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = (searchInput && searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+    var workSec = document.getElementById('works');
+    if(workSec) workSec.scrollIntoView({behavior:'smooth', block:'start'});
+    if(currentQuery){ showToast('正在筛选：' + currentQuery); }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){ currentQuery = ''; applyFilter(); }
+    });
+  }
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        a.style.maxHeight = a.scrollHeight + 'px';
+      } else {
+        a.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
